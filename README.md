@@ -148,4 +148,17 @@ Proyecto funcional con:
 * Gestión de Turnos
 * Integración con API REST Spring Boot
 
+## Repositorios
+
+Backend: https://github.com/Marcos-MEG-H44/consultorio-api
+
+Frontend: https://github.com/Marcos-MEG-H44/API1-consultorio-frontend
+
+## Credenciales de prueba
+
+Usuario: marcos
+Contraseña: password
+
 Desarrollado como trabajo práctico para la materia Programación / Desarrollo de Aplicaciones.
+
+
