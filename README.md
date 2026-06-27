@@ -111,54 +111,5 @@ Desde la carpeta API1-consultorio-frontend ejecutar:
 
 npm install
 
----
-
-## Ejecutar proyecto
-
-npm run dev
-
-Por defecto se abrirá en:
-
-http://localhost:5173
-
----
-
-## Conexión con Backend
-
-El frontend consume la API desarrollada en Spring Boot:
-
-http://localhost:8080
-
-Antes de iniciar el frontend debe estar ejecutándose el backend.
-
-Cada request envía automáticamente el token JWT en el header:
-
-Authorization: Bearer {token}
-
----
-
-## Estado actual
-
-Proyecto funcional con:
-
-* Login con autenticación JWT
-* Rutas protegidas implementadas
-* CRUD de Pacientes
-* CRUD de Médicos
-* Gestión de Turnos
-* Integración con API REST Spring Boot
-
-## Repositorios
-
-Backend: https://github.com/Marcos-MEG-H44/consultorio-api
-
-Frontend: https://github.com/Marcos-MEG-H44/API1-consultorio-frontend
-
-## Credenciales de prueba
-
-Usuario: marcos
-Contraseña: password
-
-Desarrollado como trabajo práctico para la materia Programación / Desarrollo de Aplicaciones.
 
 

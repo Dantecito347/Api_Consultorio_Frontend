@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 function Navbar() {
   return (
     <nav>
-      <h2>Consultorio Médico</h2>
+      <h2>Consultorio - UTN</h2>
 
       <ul>
         <li>
@@ -11,15 +11,15 @@ function Navbar() {
         </li>
 
         <li>
-          <Link to="/pacientes">Pacientes</Link>
+          <Link to="/pacientes">Paciente</Link>
         </li>
 
         <li>
-          <Link to="/medicos">Médicos</Link>
+          <Link to="/medicos">Médico</Link>
         </li>
 
         <li>
-          <Link to="/turnos">Turnos</Link>
+          <Link to="/turnos">Turno</Link>
         </li>
       </ul>
     </nav>
